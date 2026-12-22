@@ -1,0 +1,312 @@
+[
+    {
+        "question": "What is the penalty for damaging a computer system under Section 43?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "43"
+        ]
+    },
+    {
+        "question": "What is the punishment under Section 66C?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "66C"
+        ]
+    },
+    {
+        "question": "What is the punishment under Section 66D?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "66D"
+        ]
+    },
+    {
+        "question": "What is the punishment under Section 67?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "67"
+        ]
+    },
+    {
+        "question": "What is Section 69A about?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "69A"
+        ]
+    },
+    {
+        "question": "What is the punishment under Section 72?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "72"
+        ]
+    },
+    {
+        "question": "What is Section 43A about?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "43A"
+        ]
+    },
+    {
+        "question": "What is the punishment under Section 66F?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "66F"
+        ]
+    },
+    {
+        "question": "When is an intermediary not liable under Section 79?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "79"
+        ]
+    },
+    {
+        "question": "Who can file an appeal under Section 57?",
+        "answerable": true,
+        "document": "it_act",
+        "sections": [
+            "57"
+        ]
+    },
+    {
+        "question": "Where does the DPDP Act apply?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "3"
+        ]
+    },
+    {
+        "question": "What does Data Principal mean?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "2"
+        ]
+    },
+    {
+        "question": "What does Data Fiduciary mean?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "2"
+        ]
+    },
+    {
+        "question": "What are the general obligations of a Data Fiduciary?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "8"
+        ]
+    },
+    {
+        "question": "What is valid consent under the DPDP Act?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "6"
+        ]
+    },
+    {
+        "question": "What is the right to access information about personal data?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "11"
+        ]
+    },
+    {
+        "question": "What are the powers and functions of the Board?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "27"
+        ]
+    },
+    {
+        "question": "What are the rules for processing children's data in the DPDP Act?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "9"
+        ]
+    },
+    {
+        "question": "What is the maximum penalty for failing to take security safeguards?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "Schedule"
+        ]
+    },
+    {
+        "question": "What is the time limit to appeal to the Appellate Tribunal?",
+        "answerable": true,
+        "document": "Data Protection Act",
+        "sections": [
+            "29"
+        ]
+    },
+    {
+        "question": "What must the notice to a Data Principal contain?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "3"
+        ]
+    },
+    {
+        "question": "How is verifiable consent obtained for a child?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "10"
+        ]
+    },
+    {
+        "question": "What are the reasonable security safeguards?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "6"
+        ]
+    },
+    {
+        "question": "What must the Board be told about a personal data breach?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "7"
+        ]
+    },
+    {
+        "question": "What must a Data Principal be told about a personal data breach?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "7"
+        ]
+    },
+    {
+        "question": "How long must processing logs be kept?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "8"
+        ]
+    },
+    {
+        "question": "What must a Significant Data Fiduciary do?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "13"
+        ]
+    },
+    {
+        "question": "How is consent verified for a person with disability who has a lawful guardian?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "11"
+        ]
+    },
+    {
+        "question": "When must personal data be erased?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "8"
+        ]
+    },
+    {
+        "question": "What contact information must a Data Fiduciary publish?",
+        "answerable": true,
+        "document": "DPDP Rules",
+        "sections": [
+            "9"
+        ]
+    },
+    {
+        "question": "What due diligence must an intermediary follow?",
+        "answerable": true,
+        "document": "it_rules",
+        "sections": [
+            "3"
+        ]
+    },
+    {
+        "question": "What must an intermediary publish on its website?",
+        "answerable": true,
+        "document": "it_rules",
+        "sections": [
+            "3"
+        ]
+    },
+    {
+        "question": "What is the Grievance Appellate Committee?",
+        "answerable": true,
+        "document": "it_rules",
+        "sections": [
+            "3A"
+        ]
+    },
+    {
+        "question": "What must a significant social media intermediary do?",
+        "answerable": true,
+        "document": "it_rules",
+        "sections": [
+            "4"
+        ]
+    },
+    {
+        "question": "How fast must a Grievance Officer acknowledge a complaint?",
+        "answerable": true,
+        "document": "it_rules",
+        "sections": [
+            "3"
+        ]
+    },
+    {
+        "question": "What did the Supreme Court decide in a 2025 cybercrime case?",
+        "answerable": false,
+        "document": "",
+        "sections": []
+    },
+    {
+        "question": "What is the punishment for murder?",
+        "answerable": false,
+        "document": "",
+        "sections": []
+    },
+    {
+        "question": "What are the RBI rules for cryptocurrency?",
+        "answerable": false,
+        "document": "",
+        "sections": []
+    },
+    {
+        "question": "Can a company fire an employee without notice?",
+        "answerable": false,
+        "document": "",
+        "sections": []
+    },
+    {
+        "question": "What is the time limit to file a defamation case?",
+        "answerable": false,
+        "document": "",
+        "sections": []
+    }
+]
